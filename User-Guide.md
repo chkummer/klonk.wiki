@@ -9,7 +9,7 @@ USB-Serial-Driver and Arduino IDE (or Terminal Application) should be installed 
 It keeps writing this line until you type `go<Enter>`
  
 ## Using klonk
-<Please add text here>
+_Please add more text here_
 
 ## Administering klonk
-<Please add text here>
+_Please add more text here_
