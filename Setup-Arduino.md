@@ -8,3 +8,5 @@ Navigate to 'Sketch' > 'Include Library' > 'Manage Library'. Then search for 'MF
 
 ## Add NeoPixel Library
 Navigate to 'Sketch' > 'Include Library' > 'Manage Library'. Then search for 'NeoPixel', select 'Adafruit NeoPixel' and then click on the 'Install' button. After the installation was completed click on 'Close'.
+
+**Note: ** You will find a detailed instructions under: https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide
