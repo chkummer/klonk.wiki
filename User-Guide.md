@@ -34,7 +34,9 @@ Just do what the text tells you to do. The System will respond with something li
     Init seq. done - your login user and passwd are set and RFID-TAG is registered.
 
 Now you have completed the initial setup, you may test/use your klonk now.
- 
+
+**Note:** Make sure you use 'Both NL & CR' within your Arduino Serial Monitor!
+
 ## Using klonk
 _Please add more text here_
 
