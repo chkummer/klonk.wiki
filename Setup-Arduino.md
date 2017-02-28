@@ -10,3 +10,9 @@ Navigate to 'Sketch' > 'Include Library' > 'Manage Library'. Then search for 'MF
 
 ## Add NeoPixel Library
 Navigate to 'Sketch' > 'Include Library' > 'Manage Library'. Then search for 'NeoPixel', select 'Adafruit NeoPixel' and then click on the 'Install' button. After the installation was completed click on 'Close'.
+
+## Add 'HID-Project' Library
+The latest version of 'Klonk' firmware requires the 'HID-Project' Library. Download the Library form https://github.com/NicoHood/HID (on Github-Page click on 'Clone or download' -> 'Download ZIP') and install it into your Arduino IDE by navigating to 'Sketch' -> 'Include Library' -> 'Add .ZIP Library...').
+
+## Add 'FasCRC' Library
+In addition the latest version of 'Klonk' firmware requires the 'FastCRC' Library. Download the Library form https://github.com/FrankBoesing/FastCRC (on Github-Page click on 'Clone or download' -> 'Download ZIP') and install it into your Arduino IDE by navigating to 'Sketch' -> 'Include Library' -> 'Add .ZIP Library...').
